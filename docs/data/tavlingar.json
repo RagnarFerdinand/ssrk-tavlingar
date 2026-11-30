@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29",
+ "uppdaterad": "2026-11-30",
  "tavlingar": [
   {
    "id": "5055",
@@ -72,24 +72,6 @@
    "anmalan_slut": "2026-11-25",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/6265"
-  },
-  {
-   "id": "6294",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-29",
-   "plats": "Värmland",
-   "klubb": "SSRK Värmland",
-   "anmalan_start": "2026-07-29",
-   "anmalan_slut": "2026-11-29",
-   "avgift": "450 kr",
-   "url": "https://skkstart.se/events/6294"
   },
   {
    "id": "6322",
