@@ -1,186 +1,6 @@
 {
- "uppdaterad": "2026-11-30",
+ "uppdaterad": "2026-12-01",
  "tavlingar": [
-  {
-   "id": "5055",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Inom avd",
-   "klubb": "SSRK Östra",
-   "anmalan_start": "2026-03-01",
-   "anmalan_slut": "2026-11-28",
-   "avgift": "650 kr",
-   "url": "https://skkstart.se/events/5055"
-  },
-  {
-   "id": "5840",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Inom avd",
-   "klubb": "SSRK Gotland",
-   "anmalan_start": "2026-05-31",
-   "anmalan_slut": "2026-11-23",
-   "avgift": "550 kr",
-   "url": "https://skkstart.se/events/5840"
-  },
-  {
-   "id": "6226",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Dalarna",
-   "klubb": "SSRK Dalarna Viltspår",
-   "anmalan_start": "2026-07-21",
-   "anmalan_slut": "2026-11-29",
-   "avgift": "550 kr",
-   "url": "https://skkstart.se/events/6226"
-  },
-  {
-   "id": "6265",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "inom avd",
-   "klubb": "SSRK Västra",
-   "anmalan_start": "2026-07-26",
-   "anmalan_slut": "2026-11-25",
-   "avgift": "550 kr",
-   "url": "https://skkstart.se/events/6265"
-  },
-  {
-   "id": "6322",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "SSRK Bergslagen",
-   "klubb": "SSRK Bergslagen",
-   "anmalan_start": "2026-01-01",
-   "anmalan_slut": "2026-11-30",
-   "avgift": "600 kr",
-   "url": "https://skkstart.se/events/6322"
-  },
-  {
-   "id": "6341",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "inom avd",
-   "klubb": "SSRK Södra",
-   "anmalan_start": "2026-10-19",
-   "anmalan_slut": "2026-11-16",
-   "avgift": "500 kr",
-   "url": "https://skkstart.se/events/6341"
-  },
-  {
-   "id": "6856",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Gävleborg",
-   "klubb": "SSRK Gävleborg",
-   "anmalan_start": "2026-10-26",
-   "anmalan_slut": "2026-11-25",
-   "avgift": "550 kr",
-   "url": "https://skkstart.se/events/6856"
-  },
-  {
-   "id": "6880",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Småland",
-   "klubb": "SSRK Småland",
-   "anmalan_start": "2026-10-05",
-   "anmalan_slut": "2026-11-29",
-   "avgift": "500 kr",
-   "url": "https://skkstart.se/events/6880"
-  },
-  {
-   "id": "6994",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Västernorrland",
-   "klubb": "SSRK Västernorrland",
-   "anmalan_start": "2026-11-01",
-   "anmalan_slut": "2026-11-25",
-   "avgift": "450 kr",
-   "url": "https://skkstart.se/events/6994"
-  },
-  {
-   "id": "7042",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-11-01",
-   "slutdatum": "2026-11-30",
-   "plats": "Inom Avd",
-   "klubb": "SSRK Östergötland",
-   "anmalan_start": "2026-11-01",
-   "anmalan_slut": "2026-11-30",
-   "avgift": "600 kr",
-   "url": "https://skkstart.se/events/7042"
-  },
   {
    "id": "5056",
    "namn": "SKK - Viltspår",
@@ -389,7 +209,7 @@
    "plats": "Falkenberg",
    "klubb": "SSRK Västra",
    "anmalan_start": "2026-11-18",
-   "anmalan_slut": "2026-11-29",
+   "anmalan_slut": "2026-12-02",
    "avgift": "750 kr",
    "url": "https://skkstart.se/events/7103"
   },
@@ -405,7 +225,7 @@
    "plats": "Kristianstad",
    "klubb": "SSRK Södra",
    "anmalan_start": "2026-10-11",
-   "anmalan_slut": "2026-11-29",
+   "anmalan_slut": "2026-12-04",
    "avgift": "800 kr",
    "url": "https://skkstart.se/events/6850"
   },
