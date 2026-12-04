@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03",
+ "uppdaterad": "2026-12-04",
  "tavlingar": [
   {
    "id": "5056",
@@ -182,23 +182,6 @@
    "url": "https://skkstart.se/events/7183"
   },
   {
-   "id": "7019",
-   "namn": "SSRK - Retrieverjaktprov A",
-   "klasser": [
-    "Nationellt",
-    "ÖKL",
-    "Officiellt"
-   ],
-   "datum": "2026-12-03",
-   "slutdatum": "2026-12-03",
-   "plats": "Falkenberg",
-   "klubb": "SSRK Västra",
-   "anmalan_start": "2026-11-02",
-   "anmalan_slut": "2026-11-19",
-   "avgift": "850 kr",
-   "url": "https://skkstart.se/events/7019"
-  },
-  {
    "id": "7064",
    "namn": "SSRK - Retrieverjaktprov A",
    "klasser": [
@@ -300,6 +283,24 @@
    "url": "https://skkstart.se/events/6267"
   },
   {
+   "id": "7191",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-01-01",
+   "slutdatum": "2027-01-31",
+   "plats": "Inom avd",
+   "klubb": "SSRK Gotland",
+   "anmalan_start": "2026-12-03",
+   "anmalan_slut": "2027-01-24",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7191"
+  },
+  {
    "id": "6268",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -318,6 +319,78 @@
    "url": "https://skkstart.se/events/6268"
   },
   {
+   "id": "7192",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-02-01",
+   "slutdatum": "2027-02-28",
+   "plats": "Inom avd",
+   "klubb": "SSRK Gotland",
+   "anmalan_start": "2026-12-03",
+   "anmalan_slut": "2027-02-21",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7192"
+  },
+  {
+   "id": "7193",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-03-01",
+   "slutdatum": "2027-03-31",
+   "plats": "Inom avd",
+   "klubb": "SSRK Gotland",
+   "anmalan_start": "2026-12-03",
+   "anmalan_slut": "2027-03-24",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7193"
+  },
+  {
+   "id": "7194",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-04-01",
+   "slutdatum": "2027-04-30",
+   "plats": "Inom avd",
+   "klubb": "SSRK Gotland",
+   "anmalan_start": "2026-12-03",
+   "anmalan_slut": "2027-04-23",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7194"
+  },
+  {
+   "id": "7195",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-05-01",
+   "slutdatum": "2027-05-31",
+   "plats": "Inom avd",
+   "klubb": "SSRK Gotland",
+   "anmalan_start": "2026-12-03",
+   "anmalan_slut": "2027-05-24",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7195"
+  },
+  {
    "id": "7087",
    "namn": "SSRK - Retrieverjaktprov B",
    "klasser": [
@@ -333,6 +406,24 @@
    "anmalan_slut": "2027-04-26",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7087"
+  },
+  {
+   "id": "7196",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-06-01",
+   "slutdatum": "2027-06-30",
+   "plats": "Inom avd",
+   "klubb": "SSRK Gotland",
+   "anmalan_start": "2026-12-03",
+   "anmalan_slut": "2027-06-23",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7196"
   },
   {
    "id": "6586",
