@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07",
+ "uppdaterad": "2026-12-08",
  "tavlingar": [
   {
    "id": "5056",
@@ -182,39 +182,6 @@
    "url": "https://skkstart.se/events/7183"
   },
   {
-   "id": "6850",
-   "namn": "SSRK - Spaniel Fältprov",
-   "klasser": [
-    "Segrarklass Parsläpp",
-    "Officiellt"
-   ],
-   "datum": "2026-12-07",
-   "slutdatum": "2026-12-07",
-   "plats": "Kristianstad",
-   "klubb": "SSRK Södra",
-   "anmalan_start": "2026-10-11",
-   "anmalan_slut": "2026-12-04",
-   "avgift": "800 kr",
-   "url": "https://skkstart.se/events/6850"
-  },
-  {
-   "id": "7107",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-12-07",
-   "slutdatum": "2026-12-07",
-   "plats": "inom avd",
-   "klubb": "SSRK Västra",
-   "anmalan_start": "2026-11-19",
-   "anmalan_slut": "2026-11-20",
-   "avgift": "550 kr",
-   "url": "https://skkstart.se/events/7107"
-  },
-  {
    "id": "7128",
    "namn": "SSRK - Retrieverjaktprov A",
    "klasser": [
@@ -358,6 +325,38 @@
    "url": "https://skkstart.se/events/7195"
   },
   {
+   "id": "7212",
+   "namn": "SSRK - Working Test Retriever",
+   "klasser": [
+    "Officiellt",
+    "Nybörjarklass"
+   ],
+   "datum": "2027-05-02",
+   "slutdatum": "2027-05-02",
+   "plats": "Skavsta",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-18",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7212"
+  },
+  {
+   "id": "7213",
+   "namn": "SSRK - Working Test Retriever",
+   "klasser": [
+    "Officiellt",
+    "Öppen klass"
+   ],
+   "datum": "2027-05-02",
+   "slutdatum": "2027-05-02",
+   "plats": "Skavsta",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-11",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7213"
+  },
+  {
    "id": "7087",
    "namn": "SSRK - Retrieverjaktprov B",
    "klasser": [
@@ -373,6 +372,193 @@
    "anmalan_slut": "2027-04-26",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7087"
+  },
+  {
+   "id": "7217",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "EKL Dummy"
+   ],
+   "datum": "2027-05-08",
+   "slutdatum": "2027-05-08",
+   "plats": "Björkvik",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-24",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7217"
+  },
+  {
+   "id": "7218",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-05-08",
+   "slutdatum": "2027-05-08",
+   "plats": "Nyköping-Kappsta",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-24",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7218"
+  },
+  {
+   "id": "7219",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "ÖKL",
+    "Officiellt"
+   ],
+   "datum": "2027-05-09",
+   "slutdatum": "2027-05-09",
+   "plats": "Nyköping-Kappsta",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-25",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7219"
+  },
+  {
+   "id": "7220",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-05-09",
+   "slutdatum": "2027-05-09",
+   "plats": "Grillby",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-25",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7220"
+  },
+  {
+   "id": "7221",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-05-12",
+   "slutdatum": "2027-05-12",
+   "plats": "Rimbo",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-28",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7221"
+  },
+  {
+   "id": "7222",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "EKL Dummy"
+   ],
+   "datum": "2027-05-15",
+   "slutdatum": "2027-05-15",
+   "plats": "Österåker",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-01",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7222"
+  },
+  {
+   "id": "7223",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-05-16",
+   "slutdatum": "2027-05-16",
+   "plats": "Ekerö",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-02",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7223"
+  },
+  {
+   "id": "7224",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-05-18",
+   "slutdatum": "2027-05-18",
+   "plats": "Enköping Södra",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-04",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7224"
+  },
+  {
+   "id": "7225",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "EKL Dummy"
+   ],
+   "datum": "2027-05-20",
+   "slutdatum": "2027-05-20",
+   "plats": "Herräng",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-06",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7225"
+  },
+  {
+   "id": "7238",
+   "namn": "SSRK - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Öppen klass",
+    "Officiellt"
+   ],
+   "datum": "2027-05-23",
+   "slutdatum": "2027-05-23",
+   "plats": "Kiplinge",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-09",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7238"
+  },
+  {
+   "id": "7239",
+   "namn": "SSRK - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Elitklass",
+    "Officiellt"
+   ],
+   "datum": "2027-05-23",
+   "slutdatum": "2027-05-23",
+   "plats": "Kiplinge",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-09",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7239"
   },
   {
    "id": "7196",
@@ -407,6 +593,242 @@
    "anmalan_slut": "2027-02-28",
    "avgift": "500 kr",
    "url": "https://skkstart.se/events/6586"
+  },
+  {
+   "id": "7214",
+   "namn": "SSRK - Working Test Retriever",
+   "klasser": [
+    "Officiellt",
+    "Nybörjarklass"
+   ],
+   "datum": "2027-06-12",
+   "slutdatum": "2027-06-12",
+   "plats": "Tystberga",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-29",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7214"
+  },
+  {
+   "id": "7215",
+   "namn": "SSRK - Working Test Retriever",
+   "klasser": [
+    "Officiellt",
+    "Elitklass"
+   ],
+   "datum": "2027-06-12",
+   "slutdatum": "2027-06-12",
+   "plats": "Tystberga",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-05-29",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7215"
+  },
+  {
+   "id": "7240",
+   "namn": "SSRK - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Öppen klass",
+    "Officiellt"
+   ],
+   "datum": "2027-06-13",
+   "slutdatum": "2027-06-13",
+   "plats": "Enköping",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-29",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7240"
+  },
+  {
+   "id": "7241",
+   "namn": "SSRK - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Elitklass",
+    "Officiellt"
+   ],
+   "datum": "2027-06-13",
+   "slutdatum": "2027-06-13",
+   "plats": "Enköping",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-29",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7241"
+  },
+  {
+   "id": "7226",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-07-27",
+   "slutdatum": "2027-07-27",
+   "plats": "Örbyhus",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-07-13",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7226"
+  },
+  {
+   "id": "7227",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "ÖKL",
+    "Officiellt"
+   ],
+   "datum": "2027-07-28",
+   "slutdatum": "2027-07-28",
+   "plats": "Örbyhus",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-07-14",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7227"
+  },
+  {
+   "id": "7242",
+   "namn": "SSRK - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Öppen klass",
+    "Officiellt"
+   ],
+   "datum": "2027-08-14",
+   "slutdatum": "2027-08-14",
+   "plats": "Tystberga",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-07-31",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7242"
+  },
+  {
+   "id": "7243",
+   "namn": "SSRK - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Elitklass",
+    "Officiellt"
+   ],
+   "datum": "2027-08-14",
+   "slutdatum": "2027-08-14",
+   "plats": "Tystberga",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-07-31",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7243"
+  },
+  {
+   "id": "7228",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "ÖKL",
+    "Officiellt"
+   ],
+   "datum": "2027-08-28",
+   "slutdatum": "2027-08-28",
+   "plats": "Båven",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-08-14",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7228"
+  },
+  {
+   "id": "7229",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-09-04",
+   "slutdatum": "2027-09-04",
+   "plats": "Vaxholm",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-08-21",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7229"
+  },
+  {
+   "id": "7230",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "ÖKL",
+    "Officiellt"
+   ],
+   "datum": "2027-09-05",
+   "slutdatum": "2027-09-05",
+   "plats": "Vaxholm",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-08-22",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7230"
+  },
+  {
+   "id": "7231",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "ÖKL",
+    "Officiellt"
+   ],
+   "datum": "2027-09-18",
+   "slutdatum": "2027-09-18",
+   "plats": "Uppsala",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-09-04",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7231"
+  },
+  {
+   "id": "7232",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "EKL Dummy"
+   ],
+   "datum": "2027-09-19",
+   "slutdatum": "2027-09-19",
+   "plats": "Uppsala",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-09-05",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7232"
+  },
+  {
+   "id": "7234",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "EKL Dummy"
+   ],
+   "datum": "2027-09-25",
+   "slutdatum": "2027-09-25",
+   "plats": "Strängnäs",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2026-12-07",
+   "anmalan_slut": "2026-12-07",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7234"
   }
  ]
 }
