@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08",
+ "uppdaterad": "2026-12-09",
  "tavlingar": [
   {
    "id": "5056",
@@ -305,6 +305,23 @@
    "anmalan_slut": "2027-04-23",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/7194"
+  },
+  {
+   "id": "7237",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-04-18",
+   "slutdatum": "2027-04-18",
+   "plats": "Ystad",
+   "klubb": "FRK Skåne-Blekinge",
+   "anmalan_start": "2026-12-08",
+   "anmalan_slut": "2027-04-04",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7237"
   },
   {
    "id": "7195",
