@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09",
+ "uppdaterad": "2026-12-10",
  "tavlingar": [
   {
    "id": "5056",
@@ -322,6 +322,23 @@
    "anmalan_slut": "2027-04-04",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7237"
+  },
+  {
+   "id": "7216",
+   "namn": "SSRK - Retrieverjaktprov B",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-04-24",
+   "slutdatum": "2027-04-24",
+   "plats": "Röskär",
+   "klubb": "SSRK Östra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-10",
+   "avgift": "0 kr",
+   "url": "https://skkstart.se/events/7216"
   },
   {
    "id": "7195",
