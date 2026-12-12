@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11",
+ "uppdaterad": "2026-12-12",
  "tavlingar": [
   {
    "id": "5056",
@@ -36,24 +36,6 @@
    "anmalan_slut": "2026-12-21",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/5841"
-  },
-  {
-   "id": "6227",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-12-01",
-   "slutdatum": "2026-12-31",
-   "plats": "Dalarna",
-   "klubb": "SSRK Dalarna Viltspår",
-   "anmalan_start": "2026-07-21",
-   "anmalan_slut": "2026-12-30",
-   "avgift": "550 kr",
-   "url": "https://skkstart.se/events/6227"
   },
   {
    "id": "6266",
