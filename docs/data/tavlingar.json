@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13",
+ "uppdaterad": "2026-12-14",
  "tavlingar": [
   {
    "id": "5056",
@@ -378,6 +378,23 @@
    "url": "https://skkstart.se/events/7237"
   },
   {
+   "id": "7290",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Öppen klass",
+    "Ordinarie",
+    "Officiellt"
+   ],
+   "datum": "2027-04-18",
+   "slutdatum": "2027-04-18",
+   "plats": "inom avd",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-03-01",
+   "anmalan_slut": "2027-04-04",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7290"
+  },
+  {
    "id": "7216",
    "namn": "SSRK - Retrieverjaktprov B",
    "klasser": [
@@ -478,6 +495,23 @@
    "anmalan_slut": "2027-04-26",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7087"
+  },
+  {
+   "id": "7291",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Öppen klass",
+    "Ordinarie",
+    "Officiellt"
+   ],
+   "datum": "2027-05-06",
+   "slutdatum": "2027-05-09",
+   "plats": "inom avd",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-04-01",
+   "anmalan_slut": "2027-04-22",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7291"
   },
   {
    "id": "7217",
@@ -956,6 +990,23 @@
    "anmalan_slut": "2027-08-22",
    "avgift": "0 kr",
    "url": "https://skkstart.se/events/7230"
+  },
+  {
+   "id": "7292",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Öppen klass",
+    "Ordinarie",
+    "Officiellt"
+   ],
+   "datum": "2027-09-09",
+   "slutdatum": "2027-09-12",
+   "plats": "inom avd",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-08-01",
+   "anmalan_slut": "2027-08-29",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7292"
   },
   {
    "id": "7231",
