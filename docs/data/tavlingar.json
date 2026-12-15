@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14",
+ "uppdaterad": "2026-12-15",
  "tavlingar": [
   {
    "id": "5056",
@@ -235,6 +235,24 @@
    "url": "https://skkstart.se/events/7273"
   },
   {
+   "id": "7310",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-01-01",
+   "slutdatum": "2027-01-31",
+   "plats": "Småland",
+   "klubb": "SSRK Småland",
+   "anmalan_start": "2026-12-15",
+   "anmalan_slut": "2027-01-30",
+   "avgift": "500 kr",
+   "url": "https://skkstart.se/events/7310"
+  },
+  {
    "id": "6268",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -287,6 +305,24 @@
    "anmalan_slut": "2027-02-25",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/7274"
+  },
+  {
+   "id": "7311",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-02-01",
+   "slutdatum": "2027-02-28",
+   "plats": "Småland",
+   "klubb": "SSRK Småland",
+   "anmalan_start": "2026-12-15",
+   "anmalan_slut": "2027-02-27",
+   "avgift": "500 kr",
+   "url": "https://skkstart.se/events/7311"
   },
   {
    "id": "7193",
