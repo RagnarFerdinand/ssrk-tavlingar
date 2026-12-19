@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18",
+ "uppdaterad": "2026-12-19",
  "tavlingar": [
   {
    "id": "5056",
@@ -162,23 +162,6 @@
    "anmalan_slut": "2026-12-26",
    "avgift": "450 kr",
    "url": "https://skkstart.se/events/7183"
-  },
-  {
-   "id": "7128",
-   "namn": "SSRK - Retrieverjaktprov A / Retriever - Field Trial",
-   "klasser": [
-    "Nationellt",
-    "ÖKL",
-    "Officiellt"
-   ],
-   "datum": "2026-12-18",
-   "slutdatum": "2026-12-18",
-   "plats": "Falkenberg",
-   "klubb": "SSRK Västra",
-   "anmalan_start": "2026-11-26",
-   "anmalan_slut": "2026-12-04",
-   "avgift": "850 kr",
-   "url": "https://skkstart.se/events/7128"
   },
   {
    "id": "7191",
