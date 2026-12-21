@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20",
+ "uppdaterad": "2026-12-21",
  "tavlingar": [
   {
    "id": "5056",
@@ -74,24 +74,6 @@
    "url": "https://skkstart.se/events/6323"
   },
   {
-   "id": "6342",
-   "namn": "SKK - Viltspår",
-   "klasser": [
-    "Anlagsklass",
-    "Öppen klass",
-    "Rörligt",
-    "Officiellt"
-   ],
-   "datum": "2026-12-01",
-   "slutdatum": "2026-12-20",
-   "plats": "inom avd",
-   "klubb": "SSRK Södra",
-   "anmalan_start": "2026-11-23",
-   "anmalan_slut": "2026-12-14",
-   "avgift": "500 kr",
-   "url": "https://skkstart.se/events/6342"
-  },
-  {
    "id": "6857",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -162,6 +144,24 @@
    "anmalan_slut": "2026-12-26",
    "avgift": "450 kr",
    "url": "https://skkstart.se/events/7183"
+  },
+  {
+   "id": "7337",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2026-12-21",
+   "slutdatum": "2026-12-31",
+   "plats": "SSRK Bergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2026-12-21",
+   "anmalan_slut": "2026-12-31",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7337"
   },
   {
    "id": "7191",
