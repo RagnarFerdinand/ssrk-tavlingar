@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22",
+ "uppdaterad": "2026-12-23",
  "tavlingar": [
   {
    "id": "5056",
@@ -344,6 +344,23 @@
    "url": "https://skkstart.se/events/7276"
   },
   {
+   "id": "7349",
+   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "klasser": [
+    "Nationellt",
+    "Officiellt",
+    "NKL"
+   ],
+   "datum": "2027-04-16",
+   "slutdatum": "2027-04-16",
+   "plats": "Ornunga",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-04-02",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7349"
+  },
+  {
    "id": "7237",
    "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
    "klasser": [
@@ -616,6 +633,40 @@
    "url": "https://skkstart.se/events/7223"
   },
   {
+   "id": "7352",
+   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Öppen klass",
+    "Officiellt"
+   ],
+   "datum": "2027-05-16",
+   "slutdatum": "2027-05-16",
+   "plats": "Hishult",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-01-15",
+   "anmalan_slut": "2027-05-01",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7352"
+  },
+  {
+   "id": "7353",
+   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Elitklass",
+    "Officiellt"
+   ],
+   "datum": "2027-05-16",
+   "slutdatum": "2027-05-16",
+   "plats": "Hishult",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-01-15",
+   "anmalan_slut": "2027-05-01",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7353"
+  },
+  {
    "id": "7224",
    "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
    "klasser": [
@@ -766,6 +817,40 @@
    "anmalan_slut": "2027-05-29",
    "avgift": "0 kr",
    "url": "https://skkstart.se/events/7215"
+  },
+  {
+   "id": "7350",
+   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Öppen klass",
+    "Inofficiellt"
+   ],
+   "datum": "2027-06-12",
+   "slutdatum": "2027-06-12",
+   "plats": "Sjöön",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-05-28",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7350"
+  },
+  {
+   "id": "7351",
+   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "klasser": [
+    "Nationellt",
+    "Elitklass",
+    "Inofficiellt"
+   ],
+   "datum": "2027-06-12",
+   "slutdatum": "2027-06-12",
+   "plats": "Sjöön",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-05-28",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7351"
   },
   {
    "id": "7240",
