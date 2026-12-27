@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26",
+ "uppdaterad": "2026-12-27",
  "tavlingar": [
   {
    "id": "5056",
@@ -51,7 +51,7 @@
    "plats": "inom avd",
    "klubb": "SSRK Västra",
    "anmalan_start": "2026-07-26",
-   "anmalan_slut": "2026-12-23",
+   "anmalan_slut": "2026-12-26",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/6266"
   },
@@ -164,6 +164,23 @@
    "url": "https://skkstart.se/events/7337"
   },
   {
+   "id": "7368",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2026-12-31",
+   "slutdatum": "2026-12-31",
+   "plats": "Inom avd",
+   "klubb": "SSRK Västra",
+   "anmalan_start": "2026-12-27",
+   "anmalan_slut": "2026-12-27",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7368"
+  },
+  {
    "id": "7191",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -216,6 +233,24 @@
    "anmalan_slut": "2027-01-30",
    "avgift": "500 kr",
    "url": "https://skkstart.se/events/7310"
+  },
+  {
+   "id": "7361",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-01-01",
+   "slutdatum": "2027-01-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2026-12-26",
+   "anmalan_slut": "2027-01-31",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7361"
   },
   {
    "id": "7192",
@@ -272,6 +307,24 @@
    "url": "https://skkstart.se/events/7311"
   },
   {
+   "id": "7362",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-02-01",
+   "slutdatum": "2027-02-28",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-02-28",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7362"
+  },
+  {
    "id": "7193",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -306,6 +359,24 @@
    "anmalan_slut": "2027-03-26",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/7275"
+  },
+  {
+   "id": "7363",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-03-01",
+   "slutdatum": "2027-03-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-03-31",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7363"
   },
   {
    "id": "7194",
