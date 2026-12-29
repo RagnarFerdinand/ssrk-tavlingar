@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28",
+ "uppdaterad": "2026-12-29",
  "tavlingar": [
   {
    "id": "5056",
@@ -320,7 +320,7 @@
    "plats": "SSRKBergslagen",
    "klubb": "SSRK Bergslagen",
    "anmalan_start": "2027-01-01",
-   "anmalan_slut": "2027-02-28",
+   "anmalan_slut": "2027-02-27",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7362"
   },
@@ -374,7 +374,7 @@
    "plats": "SSRKBergslagen",
    "klubb": "SSRK Bergslagen",
    "anmalan_start": "2027-01-01",
-   "anmalan_slut": "2027-03-31",
+   "anmalan_slut": "2027-03-30",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7363"
   },
@@ -415,12 +415,30 @@
    "url": "https://skkstart.se/events/7276"
   },
   {
+   "id": "7380",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-04-01",
+   "slutdatum": "2027-04-30",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-04-29",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7380"
+  },
+  {
    "id": "7349",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-04-16",
    "slutdatum": "2027-04-16",
@@ -433,11 +451,11 @@
   },
   {
    "id": "7237",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-04-18",
    "slutdatum": "2027-04-18",
@@ -467,11 +485,11 @@
   },
   {
    "id": "7216",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-04-24",
    "slutdatum": "2027-04-24",
@@ -519,8 +537,26 @@
    "url": "https://skkstart.se/events/7277"
   },
   {
+   "id": "7381",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-05-01",
+   "slutdatum": "2027-05-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-05-30",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7381"
+  },
+  {
    "id": "7212",
-   "namn": "SSRK - Working Test Retriever / Retriever - Working Test",
+   "namn": "SSRK - Retriever - Working Test",
    "klasser": [
     "Officiellt",
     "Nybörjarklass"
@@ -536,7 +572,7 @@
   },
   {
    "id": "7213",
-   "namn": "SSRK - Working Test Retriever / Retriever - Working Test",
+   "namn": "SSRK - Retriever - Working Test",
    "klasser": [
     "Officiellt",
     "Öppen klass"
@@ -552,11 +588,11 @@
   },
   {
    "id": "7087",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "EKL Dummy"
+    "EKL Dummy",
+    "Officiellt"
    ],
    "datum": "2027-05-06",
    "slutdatum": "2027-05-06",
@@ -586,11 +622,11 @@
   },
   {
    "id": "7217",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "EKL Dummy"
+    "EKL Dummy",
+    "Officiellt"
    ],
    "datum": "2027-05-08",
    "slutdatum": "2027-05-08",
@@ -603,11 +639,11 @@
   },
   {
    "id": "7218",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-05-08",
    "slutdatum": "2027-05-08",
@@ -620,7 +656,7 @@
   },
   {
    "id": "7219",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
     "ÖKL",
@@ -637,11 +673,11 @@
   },
   {
    "id": "7220",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-05-09",
    "slutdatum": "2027-05-09",
@@ -654,11 +690,11 @@
   },
   {
    "id": "7221",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-05-12",
    "slutdatum": "2027-05-12",
@@ -671,11 +707,11 @@
   },
   {
    "id": "7222",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "EKL Dummy"
+    "EKL Dummy",
+    "Officiellt"
    ],
    "datum": "2027-05-15",
    "slutdatum": "2027-05-15",
@@ -688,11 +724,11 @@
   },
   {
    "id": "7223",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-05-16",
    "slutdatum": "2027-05-16",
@@ -705,10 +741,10 @@
   },
   {
    "id": "7352",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Öppen klass",
+    "Novice",
     "Officiellt"
    ],
    "datum": "2027-05-16",
@@ -722,10 +758,10 @@
   },
   {
    "id": "7353",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Elitklass",
+    "Open",
     "Officiellt"
    ],
    "datum": "2027-05-16",
@@ -739,11 +775,11 @@
   },
   {
    "id": "7224",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-05-18",
    "slutdatum": "2027-05-18",
@@ -756,11 +792,11 @@
   },
   {
    "id": "7225",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "EKL Dummy"
+    "EKL Dummy",
+    "Officiellt"
    ],
    "datum": "2027-05-20",
    "slutdatum": "2027-05-20",
@@ -773,10 +809,10 @@
   },
   {
    "id": "7238",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Öppen klass",
+    "Novice",
     "Officiellt"
    ],
    "datum": "2027-05-23",
@@ -790,10 +826,10 @@
   },
   {
    "id": "7239",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Elitklass",
+    "Open",
     "Officiellt"
    ],
    "datum": "2027-05-23",
@@ -842,8 +878,26 @@
    "url": "https://skkstart.se/events/7278"
   },
   {
+   "id": "7382",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-06-01",
+   "slutdatum": "2027-06-30",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-06-29",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7382"
+  },
+  {
    "id": "6586",
-   "namn": "SSRK - Working Test Retriever / Retriever - Working Test",
+   "namn": "SSRK - Retriever - Working Test",
    "klasser": [
     "Inofficiellt",
     "Unghundsklass (endast inofficiellt)"
@@ -859,7 +913,7 @@
   },
   {
    "id": "7214",
-   "namn": "SSRK - Working Test Retriever / Retriever - Working Test",
+   "namn": "SSRK - Retriever - Working Test",
    "klasser": [
     "Officiellt",
     "Nybörjarklass"
@@ -875,7 +929,7 @@
   },
   {
    "id": "7215",
-   "namn": "SSRK - Working Test Retriever / Retriever - Working Test",
+   "namn": "SSRK - Retriever - Working Test",
    "klasser": [
     "Officiellt",
     "Elitklass"
@@ -891,10 +945,10 @@
   },
   {
    "id": "7350",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Öppen klass",
+    "Novice",
     "Inofficiellt"
    ],
    "datum": "2027-06-12",
@@ -908,10 +962,10 @@
   },
   {
    "id": "7351",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Elitklass",
+    "Open",
     "Inofficiellt"
    ],
    "datum": "2027-06-12",
@@ -925,10 +979,10 @@
   },
   {
    "id": "7240",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Öppen klass",
+    "Novice",
     "Officiellt"
    ],
    "datum": "2027-06-13",
@@ -942,10 +996,10 @@
   },
   {
    "id": "7241",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Elitklass",
+    "Open",
     "Officiellt"
    ],
    "datum": "2027-06-13",
@@ -976,12 +1030,30 @@
    "url": "https://skkstart.se/events/7279"
   },
   {
+   "id": "7383",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-07-01",
+   "slutdatum": "2027-07-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-07-30",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7383"
+  },
+  {
    "id": "7226",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-07-27",
    "slutdatum": "2027-07-27",
@@ -994,7 +1066,7 @@
   },
   {
    "id": "7227",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
     "ÖKL",
@@ -1028,11 +1100,29 @@
    "url": "https://skkstart.se/events/7280"
   },
   {
+   "id": "7384",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Inofficiellt"
+   ],
+   "datum": "2027-08-01",
+   "slutdatum": "2027-08-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-08-30",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7384"
+  },
+  {
    "id": "7242",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Öppen klass",
+    "Novice",
     "Officiellt"
    ],
    "datum": "2027-08-14",
@@ -1046,10 +1136,10 @@
   },
   {
    "id": "7243",
-   "namn": "SSRK - Mock Trial / Retriever - Mock Trial",
+   "namn": "SSRK - Retriever - Mock Trial",
    "klasser": [
     "Nationellt",
-    "Elitklass",
+    "Open",
     "Officiellt"
    ],
    "datum": "2027-08-14",
@@ -1063,7 +1153,7 @@
   },
   {
    "id": "7228",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
     "ÖKL",
@@ -1097,12 +1187,30 @@
    "url": "https://skkstart.se/events/7281"
   },
   {
+   "id": "7385",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-09-01",
+   "slutdatum": "2027-09-30",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-09-29",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7385"
+  },
+  {
    "id": "7229",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "NKL"
+    "NKL",
+    "Officiellt"
    ],
    "datum": "2027-09-04",
    "slutdatum": "2027-09-04",
@@ -1115,7 +1223,7 @@
   },
   {
    "id": "7230",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
     "ÖKL",
@@ -1149,7 +1257,7 @@
   },
   {
    "id": "7231",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
     "ÖKL",
@@ -1166,11 +1274,11 @@
   },
   {
    "id": "7232",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "EKL Dummy"
+    "EKL Dummy",
+    "Officiellt"
    ],
    "datum": "2027-09-19",
    "slutdatum": "2027-09-19",
@@ -1183,11 +1291,11 @@
   },
   {
    "id": "7234",
-   "namn": "SSRK - Retrieverjaktprov B / Retriever - Retrieverjaktprov",
+   "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
     "Nationellt",
-    "Officiellt",
-    "EKL Dummy"
+    "EKL Dummy",
+    "Officiellt"
    ],
    "datum": "2027-09-25",
    "slutdatum": "2027-09-25",
@@ -1217,6 +1325,24 @@
    "url": "https://skkstart.se/events/7282"
   },
   {
+   "id": "7386",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-10-01",
+   "slutdatum": "2027-10-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-10-30",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7386"
+  },
+  {
    "id": "7283",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -1235,6 +1361,24 @@
    "url": "https://skkstart.se/events/7283"
   },
   {
+   "id": "7387",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-11-01",
+   "slutdatum": "2027-11-30",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-11-29",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7387"
+  },
+  {
    "id": "7284",
    "namn": "SKK - Viltspår",
    "klasser": [
@@ -1251,6 +1395,24 @@
    "anmalan_slut": "2027-12-27",
    "avgift": "550 kr",
    "url": "https://skkstart.se/events/7284"
+  },
+  {
+   "id": "7388",
+   "namn": "SKK - Viltspår",
+   "klasser": [
+    "Anlagsklass",
+    "Öppen klass",
+    "Rörligt",
+    "Officiellt"
+   ],
+   "datum": "2027-12-01",
+   "slutdatum": "2027-12-31",
+   "plats": "SSRKBergslagen",
+   "klubb": "SSRK Bergslagen",
+   "anmalan_start": "2027-01-01",
+   "anmalan_slut": "2027-12-30",
+   "avgift": "600 kr",
+   "url": "https://skkstart.se/events/7388"
   }
  ]
 }
