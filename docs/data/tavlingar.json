@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29",
+ "uppdaterad": "2026-12-30",
  "tavlingar": [
   {
    "id": "5056",
@@ -251,6 +251,22 @@
    "anmalan_slut": "2027-01-31",
    "avgift": "600 kr",
    "url": "https://skkstart.se/events/7361"
+  },
+  {
+   "id": "7312",
+   "namn": "SSRK - Spaniel - Field trial",
+   "klasser": [
+    "Open Parsläpp",
+    "Officiellt"
+   ],
+   "datum": "2027-01-24",
+   "slutdatum": "2027-01-24",
+   "plats": "Kristianstad",
+   "klubb": "SSRK Södra",
+   "anmalan_start": "2026-12-29",
+   "anmalan_slut": "2027-01-15",
+   "avgift": "800 kr",
+   "url": "https://skkstart.se/events/7312"
   },
   {
    "id": "7192",
