@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30",
+ "uppdaterad": "2026-12-31",
  "tavlingar": [
   {
    "id": "5056",
@@ -671,6 +671,25 @@
    "url": "https://skkstart.se/events/7218"
   },
   {
+   "id": "7393",
+   "namn": "SSRK - Tollingjaktprov",
+   "klasser": [
+    "Nationellt",
+    "NKL",
+    "ÖKL",
+    "EKL",
+    "Officiellt"
+   ],
+   "datum": "2027-05-08",
+   "slutdatum": "2027-05-08",
+   "plats": "Eksjö",
+   "klubb": "SSRK Småland",
+   "anmalan_start": "2026-12-29",
+   "anmalan_slut": "2027-04-19",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7393"
+  },
+  {
    "id": "7219",
    "namn": "SSRK - Retriever - Retrieverjaktprov",
    "klasser": [
@@ -703,6 +722,25 @@
    "anmalan_slut": "2027-04-25",
    "avgift": "0 kr",
    "url": "https://skkstart.se/events/7220"
+  },
+  {
+   "id": "7394",
+   "namn": "SSRK - Tollingjaktprov",
+   "klasser": [
+    "Nationellt",
+    "NKL",
+    "ÖKL",
+    "EKL",
+    "Officiellt"
+   ],
+   "datum": "2027-05-09",
+   "slutdatum": "2027-05-09",
+   "plats": "Eksjö",
+   "klubb": "SSRK Småland",
+   "anmalan_start": "2026-12-29",
+   "anmalan_slut": "2027-04-19",
+   "avgift": "550 kr",
+   "url": "https://skkstart.se/events/7394"
   },
   {
    "id": "7221",
